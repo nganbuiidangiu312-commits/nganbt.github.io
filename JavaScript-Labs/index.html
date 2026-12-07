@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript & jQuery Labs – Bùi Thanh Ngân</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fdf2f8 0%, #f0f9ff 100%);
+      color: #334155;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    header {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 28px;
+      box-shadow: 0 8px 24px rgba(148, 163, 184, 0.15);
+      border: 1px solid #fce7f3;
+    }
+    header h1 {
+      font-size: 26px;
+      color: #be185d;
+      margin-bottom: 8px;
+    }
+    header p {
+      font-size: 15px;
+      color: #475569;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 14px;
+      padding: 22px 24px;
+      box-shadow: 0 6px 18px rgba(148, 163, 184, 0.12);
+      border: 1px solid #e2e8f0;
+    }
+    .card h2 {
+      font-size: 18px;
+      color: #0369a1;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e0f2fe;
+    }
+    ul {
+      list-style: none;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    a {
+      display: block;
+      padding: 8px 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: #334155;
+      background: #f8fafc;
+      font-size: 14px;
+      transition: all 0.2s ease;
+    }
+    a:hover {
+      background: #fce7f3;
+      color: #be185d;
+      transform: translateX(4px);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Bài tập thực hành JavaScript & jQuery (Lab 08 – 10)</h1>
+      <p><strong>Sinh viên thực hiện:</strong> Bùi Thanh Ngân &nbsp;|&nbsp; <strong>MSSV:</strong> 87241020372</p>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Lab 08 – JavaScript 1</h2>
+        <ul>
+          <li><a href="Lab08/lab08-walkthrough01.html" target="_blank">Exercise 8.1 – Variables & Output</a></li>
+          <li><a href="Lab08/lab08-walkthrough02.html" target="_blank">Exercise 8.2 – External Script</a></li>
+          <li><a href="Lab08/lab08-walkthrough03.html" target="_blank">Exercise 8.3 – Prompt & Alert</a></li>
+          <li><a href="Lab08/lab08-walkthrough04.html" target="_blank">Exercise 8.4 – Conditionals</a></li>
+          <li><a href="Lab08/lab08-walkthrough05.html" target="_blank">Exercise 8.5 – Loops</a></li>
+          <li><a href="Lab08/lab08-walkthrough06.html" target="_blank">Exercise 8.6 – Functions</a></li>
+          <li><a href="Lab08/lab08-walkthrough07.html" target="_blank">Exercise 8.7 – Arrays</a></li>
+          <li><a href="Lab08/lab08-walkthrough08.html" target="_blank">Exercise 8.8 – Objects</a></li>
+          <li><a href="Lab08/lab08-walkthrough09.html" target="_blank">Exercise 8.9 – Object Methods</a></li>
+          <li><a href="Lab08/lab08-walkthrough10.html" target="_blank">Exercise 8.10 – Object Constructors</a></li>
+          <li><a href="Lab08/lab08-walkthrough11.html" target="_blank">Exercise 8.11 – Math & Date Objects</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Lab 09 – JavaScript 2 (DOM & Events)</h2>
+        <ul>
+          <li><a href="Lab09/lab09-walkthrough01.html" target="_blank">Exercise 9.1 – Basic DOM Selection</a></li>
+          <li><a href="Lab09/lab09-walkthrough02.html" target="_blank">Exercise 9.2 – DOM Family Relations</a></li>
+          <li><a href="Lab09/lab09-walkthrough03.html" target="_blank">Exercise 9.3 – Modifying the DOM</a></li>
+          <li><a href="Lab09/lab09-walkthrough04.html" target="_blank">Exercise 9.4 – Simple Event Handling</a></li>
+          <li><a href="Lab09/lab09-walkthrough05.html" target="_blank">Exercise 9.5 – Load Events</a></li>
+          <li><a href="Lab09/lab09-walkthrough06.html" target="_blank">Exercise 9.6 – Debugging</a></li>
+          <li><a href="Lab09/lab09-walkthrough07.html" target="_blank">Exercise 9.7 – Working with Forms</a></li>
+          <li><a href="Lab09/lab09-walkthrough08.html" target="_blank">Exercise 9.8 – Form Validation</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Lab 10 – JavaScript 3 (jQuery)</h2>
+        <ul>
+          <li><a href="Lab10/lab10-walkthrough01.html" target="_blank">Exercise 10.1 & 10.2 – Basic Selectors</a></li>
+          <li><a href="Lab10/lab10-walkthrough03.html" target="_blank">Exercise 10.3 – Advanced Selectors</a></li>
+          <li><a href="Lab10/lab10-walkthrough04.html" target="_blank">Exercise 10.4 – jQuery Listeners</a></li>
+          <li><a href="Lab10/lab10-walkthrough05.html" target="_blank">Exercise 10.5 – Inserting DOM Elements</a></li>
+          <li><a href="Lab10/lab10-walkthrough06.html" target="_blank">Exercise 10.6 – Simple Animation</a></li>
+          <li><a href="Lab10/lab10-walkthrough07.html" target="_blank">Exercise 10.7 – Image Preview Animation</a></li>
+          <li><a href="Lab10/lab10-walkthrough08.html" target="_blank">Exercise 10.8 – Complex Animations</a></li>
+          <li><a href="Lab10/lab10-walkthrough09.html" target="_blank">Exercise 10.9 – GET Requests</a></li>
+          <li><a href="Lab10/lab10-walkthrough10.html" target="_blank">Exercise 10.10 – jqXHR Handling</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
