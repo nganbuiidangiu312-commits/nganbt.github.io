@@ -411,6 +411,20 @@
         .volume-control i { color: var(--primary); font-size: 1.05rem; }
         .volume-slider { width: 85px; accent-color: var(--primary); cursor: pointer; height: 5px; }
 
+        /* ASSIGNMENT LINKS */
+.assignment-link {
+    display: inline-block;
+    margin-top: 22px;
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.assignment-link:hover {
+    color: var(--secondary);
+    transform: translateX(5px);
+}
         /* FOOTER */
         footer {
             text-align: center; padding: 2.5rem;
@@ -480,6 +494,7 @@
                     <li><a href="#about">Giới thiệu</a></li>
                     <li><a href="#skills">Kỹ năng</a></li>
                     <li><a href="#projects">Dự án</a></li>
+                    <li><a href="#assignments">Bài tập</a></li>
                 </ul>
             </div>
         </header>
@@ -573,6 +588,82 @@
                     </div>
                 </div>
             </section>
+            
+<!-- ASSIGNMENTS SECTION -->
+<section id="assignments" class="glass-section"
+         style="margin-bottom: 50px;">
+
+    <h2 class="section-title">
+        <i class="fas fa-book-open"></i>
+        Bài Tập Thực Hành
+    </h2>
+
+    <p style="margin-bottom: 25px; color: var(--text-muted);">
+        Tổng hợp các bài tập thực hành trong học phần
+        Phát triển ứng dụng Thương mại điện tử.
+    </p>
+
+    <div class="grid-2">
+
+        <!-- BÀI TẬP 1 -->
+        <div class="project-card">
+            <div>
+                <span class="project-badge">HTML / Front-End</span>
+                <h4>Advanced Front-End</h4>
+                <p>Bài tập thực hành HTML nâng cao.</p>
+            </div>
+            <a class="assignment-link"
+               href="./Adv_FE/bai1.html"
+               target="_blank">
+                Mở bài tập →
+            </a>
+        </div>
+
+        <!-- BÀI TẬP 2 -->
+        <div class="project-card">
+            <div>
+                <span class="project-badge">HTML / CSS</span>
+                <h4>CSS cơ bản - Lab 04</h4>
+                <p>Các bài thực hành và sản phẩm trong thư mục CSS-CoBan.</p>
+            </div>
+            <a class="assignment-link"
+               href="./CSS-CoBan/"
+               target="_blank">
+                Mở bài tập →
+            </a>
+        </div>
+
+        <!-- BÀI TẬP 3 -->
+        <div class="project-card">
+            <div>
+                <span class="project-badge">JavaScript</span>
+                <h4>JavaScript cơ bản</h4>
+                <p>Các bài tập thực hành JavaScript.</p>
+            </div>
+            <a class="assignment-link"
+               href="./JS/Bai1.html"
+               target="_blank">
+                Mở bài tập →
+            </a>
+        </div>
+
+        <!-- BÀI TẬP 4 -->
+        <div class="project-card">
+            <div>
+                <span class="project-badge">JavaScript Labs</span>
+                <h4>JavaScript Lab 08 - 10</h4>
+                <p>Tổng hợp các bài thực hành JavaScript Labs.</p>
+            </div>
+            <a class="assignment-link"
+               href="./JavaScript-Labs/"
+               target="_blank">
+                Mở bài tập →
+            </a>
+        </div>
+
+    </div>
+</section>
+
         </div>
     </div>
 
