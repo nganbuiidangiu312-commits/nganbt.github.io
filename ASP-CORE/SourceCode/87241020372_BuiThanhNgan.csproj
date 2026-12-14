@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>aspnet-_87241020372_BuiThanhNgan-e39c81ea-e4d7-470f-9236-da972d1609c9</UserSecretsId>
+    <RootNamespace>_87241020372_BuiThanhNgan</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="app.db" CopyToOutputDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore" Version="10.0.16" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.16" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="10.0.16" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.*" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design"
+                  Version="10.0.*"
+                  PrivateAssets="all"
+                  Condition="'$(Configuration)' == 'Debug'" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.*" />
+
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools"
+                      Version="10.0.16"
+                      PrivateAssets="all"
+                      Condition="'$(Configuration)' == 'Debug'" />
+
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design"
+                      Version="10.0.*"
+                      PrivateAssets="all"
+                      Condition="'$(Configuration)' == 'Debug'" />
+  </ItemGroup>
+
+</Project>
