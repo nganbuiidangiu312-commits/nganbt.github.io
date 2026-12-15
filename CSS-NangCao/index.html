@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 07: Advanced CSS Layout - Bùi Thanh Ngân</title>
+  <link rel="stylesheet" href="Lab07/bootstrap/css/bootstrap.min.css">
+  <style>
+    body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #333; }
+    .hero-section { background: linear-gradient(135deg, #005f73, #0a9396); color: white; padding: 40px 20px; border-radius: 10px; margin-top: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    .avatar-img { width: 130px; height: 130px; object-fit: cover; border-radius: 50%; border: 4px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+    .card-box { background: #fff; border-radius: 8px; padding: 25px; margin-top: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+    .section-title { border-left: 4px solid #0a9396; padding-left: 12px; font-weight: 700; color: #005f73; margin-bottom: 18px; }
+    .ex-badge { display: inline-block; margin: 4px 4px 4px 0; transition: transform 0.2s; }
+    .ex-badge:hover { transform: translateY(-2px); }
+  </style>
+</head>
+<body>
+
+<div class="container" style="max-width: 1000px; margin-bottom: 50px;">
+  <!-- 4.1 Thông tin cá nhân -->
+  <div class="hero-section">
+    <div class="row">
+      <div class="col-sm-3 text-center">
+        <img src="avatar.jpg" alt="Ảnh đại diện" class="avatar-img" onerror="this.src='https://via.placeholder.com/130?text=BTN'">
+      </div>
+      <div class="col-sm-9">
+        <h2 style="margin-top: 5px; font-weight: 700;">BÙI THANH NGÂN</h2>
+        <p style="font-size: 16px; margin-bottom: 6px;"><strong>MSSV:</strong> 87241020372 &nbsp;|&nbsp; <strong>Lớp học phần:</strong> 26C3INF50902701</p>
+        <p style="font-size: 15px; margin-bottom: 12px;">Học phần: Phát triển ứng dụng Thương mại điện tử – UEH</p>
+        <a href="https://github.com/nganbt" target="_blank" class="btn btn-warning btn-sm">
+          <span class="glyphicon glyphicon-link"></span> Truy cập GitHub Cá Nhân
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4.2 Giới thiệu về bài thực hành -->
+  <div class="card-box">
+    <h3 class="section-title">1. Giới thiệu bài thực hành Lab 07</h3>
+    <p>
+      Bài thực hành <strong>Lab 07: Advanced CSS – Layout</strong> tập trung vào các kỹ thuật dàn trang và xử lý giao diện nâng cao trong phát triển web hiện đại. Thông qua 19 bài tập thực hành, sinh viên nắm vững cách kiểm soát luồng hiển thị tự nhiên (Document Flow), định vị chính xác từng thành phần giao diện, thiết kế bố cục đa cột, tối ưu hiển thị đa thiết bị (Responsive Web Design) và tạo các hiệu ứng chuyển động mượt mà nhằm nâng cao trải nghiệm người dùng (UX) trên các website thương mại điện tử.
+    </p>
+  </div>
+
+  <!-- 4.3 Danh sách và liên kết đến các Exercise -->
+  <div class="card-box">
+    <h3 class="section-title">2. Danh sách & Liên kết các Exercise (Lab 07)</h3>
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover">
+        <thead>
+          <tr class="info">
+            <th style="width: 15%;">Nhóm bài</th>
+            <th style="width: 35%;">Nội dung kỹ thuật</th>
+            <th style="width: 50%;">Liên kết truy cập trực tiếp</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>7.1 – 7.4</strong></td>
+            <td>Document flow, Relative/Absolute positioning, Z-index</td>
+            <td>
+              <a href="Lab07/lab07-exercise01.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.1</a>
+              <a href="Lab07/lab07-exercise02.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.2</a>
+              <a href="Lab07/lab07-exercise03.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.3</a>
+              <a href="Lab07/lab07-exercise04.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.4</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>7.5 – 7.9</strong></td>
+            <td>Float, Clear và kết hợp Positioning chồng lớp</td>
+            <td>
+              <a href="Lab07/lab07-exercise05.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.5</a>
+              <a href="Lab07/lab07-exercise06.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.6</a>
+              <a href="Lab07/lab07-exercise07.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.7</a>
+              <a href="Lab07/lab07-exercise08.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.8</a>
+              <a href="Lab07/lab07-exercise09.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.9</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>7.10 – 7.13</strong></td>
+            <td>Bố cục 2–3 cột, Media Queries & Viewport (7.13 tích hợp trong 7.12)</td>
+            <td>
+              <a href="Lab07/lab07-exercise10.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.10</a>
+              <a href="Lab07/lab07-exercise11.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.11</a>
+              <a href="Lab07/lab07-exercise12.html" target="_blank" class="btn btn-primary btn-xs ex-badge">Ex 7.12 & 7.13</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>7.14 – 7.18</strong></td>
+            <td>Transforms, Transitions, Filters và Keyframe Animations</td>
+            <td>
+              <a href="Lab07/lab07-exercise14.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.14</a>
+              <a href="Lab07/lab07-exercise15.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.15</a>
+              <a href="Lab07/lab07-exercise16.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.16</a>
+              <a href="Lab07/lab07-exercise17.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.17</a>
+              <a href="Lab07/lab07-exercise18.html" target="_blank" class="btn btn-default btn-xs ex-badge">Ex 7.18</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>7.19</strong></td>
+            <td>Ứng dụng Bootstrap Grid System & UI Components</td>
+            <td>
+              <a href="Lab07/lab07-exercise19.html" target="_blank" class="btn btn-success btn-xs ex-badge">Ex 7.19 (Bootstrap)</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 4.4 Kiến thức và kỹ năng đã học -->
+  <div class="card-box">
+    <h3 class="section-title">3. Kiến thức và kỹ năng đã tiếp thu</h3>
+    <ul>
+      <li><strong>Kiểm soát hiển thị & Định vị:</strong> Hiểu rõ sự khác biệt giữa <code>block</code>, <code>inline</code>, <code>inline-block</code>; biết cách dùng <code>relative</code> làm gốc tọa độ cho <code>absolute</code> và kiểm soát thứ tự đè lớp bằng <code>z-index</code>.</li>
+      <li><strong>Xử lý Float & Dàn trang đa cột:</strong> Thành thạo kỹ thuật đẩy phần tử sang trái/phải với <code>float</code>, chống tràn khung bằng <code>clear</code> và kết hợp <code>margin</code> để xây dựng giao diện 2 cột, 3 cột.</li>
+      <li><strong>Thiết kế Responsive:</strong> Biết cách khai báo thẻ <code>viewport</code> và viết <code>@media queries</code> tách biệt giao diện Desktop và Mobile, tự động điều chỉnh menu điều hướng theo kích thước màn hình.</li>
+      <li><strong>Hiệu ứng tương tác trực quan:</strong> Áp dụng <code>transform</code> (xoay, phóng to, dịch chuyển), <code>transition</code> (chuyển cảnh mượt khi hover), <code>filter</code> (chỉnh màu, làm mờ ảnh) và <code>@keyframes animation</code>.</li>
+      <li><strong>Tăng tốc với Bootstrap:</strong> Nắm vững hệ thống lưới 12 cột (Grid System), cột lồng nhau (Nested Columns) cùng các thành phần dựng sẵn như Navbar, Jumbotron, Panel, List-group.</li>
+    </ul>
+  </div>
+
+  <!-- 4.5 Tự đánh giá sau khi hoàn thành (100 - 150 từ) -->
+  <div class="card-box">
+    <h3 class="section-title">4. Tự đánh giá sau khi hoàn thành</h3>
+    <p style="text-align: justify; line-height: 1.6;">
+      Qua bài thực hành Lab 07, kỹ thuật CSS nâng cao quan trọng nhất mà em nắm được là tư duy chia bố cục đa cột kết hợp Media Queries và Bootstrap Grid để website tự động thích ứng trên cả máy tính lẫn điện thoại. Trong quá trình làm, phần khiến em tốn nhiều thời gian nhất là nhóm bài 7.10 – 7.13 vì phải tính toán chính xác độ rộng cột, khoảng cách margin và kiểm soát điểm ngắt (breakpoint) khi chuyển đổi giao diện Desktop sang Mobile. Tuy nhiên, đây cũng là phần hữu ích nhất vì có thể áp dụng trực tiếp vào dự án website thương mại điện tử: dùng hệ thống lưới để dàn trang danh mục sản phẩm, dùng <code>position</code> và <code>z-index</code> để gắn nhãn giảm giá (badge) lên góc ảnh sản phẩm, dùng <code>transition</code> và <code>transform</code> tạo hiệu ứng phóng to nhẹ khi khách hàng di chuột vào thẻ sản phẩm, và dùng Media Queries để tối ưu thanh menu điều hướng trên điện thoại.
+    </p>
+  </div>
+</div>
+
+</body>
+</html>
